@@ -21,7 +21,7 @@ $v = (string) max(filemtime(__DIR__ . '/estilos.css'), filemtime(__DIR__ . '/app
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title><?= $e($config['titulo']) ?></title>
-    <meta name="description" content="Tablero colectivo para sumar las recitaciones del mantra de Gueshela.">
+    <meta name="description" content="<?= $e($config['descripcion'] ?? '') ?>">
     <meta name="theme-color" content="#f7f1ec" media="(prefers-color-scheme: light)">
     <meta name="theme-color" content="#1d1a27" media="(prefers-color-scheme: dark)">
     <meta name="mobile-web-app-capable" content="yes">

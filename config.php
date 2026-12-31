@@ -4,6 +4,8 @@
 // para que en el servidor la base viva fuera de la carpeta pública.
 $config = [
     'titulo'   => 'Acumulación de Vajrasatva',
+    // Resumen que muestran WhatsApp, Telegram y los buscadores al compartir el enlace.
+    'descripcion' => 'Tablero colectivo para sumar las recitaciones del mantra de Vajrasatva.',
     // Frase destacada que va entre el título y el mantra. Dejala vacía ('') para no mostrarla.
     'destacado' => 'La Sangha de Córdoba te agradece, Gueshela, estos 50 años de bondad, haciéndote una ofrenda llena de amor de 100.000 mantras ❤️',
 

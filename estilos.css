@@ -215,21 +215,30 @@ h1 {
     line-height: 1.45;
     color: var(--tinta);
 }
-/* Arriba el significado y la frase de transición; debajo de la línea fina, el mantra. */
-.oracion p.significado {
+/* Arriba la introducción, la frase chica y la súplica; debajo de la línea fina, los mantras. */
+.antes-mantras {
     margin-bottom: 14px;
-    font-size: clamp(1.2rem, 3.6vw, 1.45rem);
-    line-height: 1.5;
-    opacity: .9;
-}
-.oracion p.antes-mantra {
-    margin-bottom: 14px;
-    padding-bottom: 12px;
+    padding-bottom: 14px;
     border-bottom: 1px solid var(--borde);
-    font-style: italic;
-    font-size: clamp(1rem, 3vw, 1.12rem);
+}
+.oracion p.introduccion {
+    margin-bottom: 14px;
+    font-style: normal;
+    font-size: clamp(1.08rem, 3.2vw, 1.25rem);
+    line-height: 1.55;
+    text-wrap: pretty;
+}
+.oracion p.antes-de-la-suplica {
+    margin-bottom: 4px;
+    font-style: normal;
+    font-size: clamp(.95rem, 2.8vw, 1.05rem);
     line-height: 1.5;
     color: var(--tinta-suave);
+}
+.oracion p.suplica {
+    font-size: clamp(1.2rem, 3.6vw, 1.45rem);
+    line-height: 1.5;
+    text-wrap: pretty;
 }
 /* Cada mantra con su etiqueta chica arriba; entre uno y otro, una línea fina. */
 .mantra-bloque + .mantra-bloque {

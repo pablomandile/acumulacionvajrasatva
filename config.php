@@ -3,7 +3,7 @@
 // Si existe config.local.php (no se versiona), sus valores pisan a estos: sirve
 // para que en el servidor la base viva fuera de la carpeta pública.
 $config = [
-    'titulo'   => 'Acumulación del mantra de Vajrasatva',
+    'titulo'   => 'Acumulación de Vajrasatva',
     // Frase destacada que va entre el título y el mantra. Dejala vacía ('') para no mostrarla.
     'destacado' => 'La Sangha de Córdoba te agradece, Gueshela, estos 50 años de bondad, haciéndote una ofrenda llena de amor de 100.000 mantras ❤️',
 
@@ -18,15 +18,18 @@ $config = [
         'Mantra corto' => 'OM VAJRA SATTO SARVA SIDDHI HUM',
     ],
 
-    // Significado del mantra: se muestra arriba del mantra, más chico. Cada salto de línea se respeta.
-    // Dejalo vacío ('') para no mostrarlo.
-    'significado' => "¡Oh, Guru Vajradhara, Kalpabhadra\n"
-                   . "Samudra Shribhadra, Kelsang Gyatso Gloria Excelente!\n"
-                   . "Sarva Sidhi Hum, por favor,\n"
-                   . "concédeme todos los logros, en particular el estado de la Unión de Heruka.",
+    // Textos del recuadro antes de los mantras, en este orden. Cualquiera vacío ('') no se muestra.
+    // Introducción: letra normal.
+    'introduccion' => 'Para que esta práctica de purificación sea eficaz debemos aplicar los cuatro poderes oponentes de manera correcta. '
+                    . 'El poder de la destrucción consiste en arrepentirnos de las acciones perjudiciales que hemos cometido en el pasado; '
+                    . 'el poder de la promesa, en tomar la determinación de no repetir estas acciones; '
+                    . 'el poder de la dependencia, en refugiarnos en Guru Vajrasatva, '
+                    . 'y el poder de la fuerza oponente, en recitar el mantra.',
+    // Frase que presenta la súplica: letra chica.
+    'antes_de_la_suplica' => 'Suplicamos mentalmente a Vajrasatva del siguiente modo:',
+    // Súplica: en itálica. Cada salto de línea se respeta.
+    'suplica' => 'Por favor, protégenos a mí y a todos los seres sintientes de los peligros de las acciones perjudiciales y sus efectos.',
 
-    // Frase de transición entre el significado y el mantra. Vacía ('') no se muestra.
-    'antes_del_mantra' => 'Nos concentramos en el significado de esta súplica y recitamos con fe el siguiente mantra tantas veces como deseemos.',
     'dedicatoria' => 'Que por nuestra acumulación de méritos todos los seres alcancen la felicidad y sus causas, y se liberen del sufrimiento y de sus causas.',
 
     // Dorso de la tarjeta del total: se ve al tocarla (no hay ningún botón que lo anuncie).

@@ -92,18 +92,31 @@ $v = (string) max(filemtime(__DIR__ . '/estilos.css'), filemtime(__DIR__ . '/app
         <details class="plan">
             <summary>¿Qué haremos?</summary>
             <ul>
-                <li>Ofreceremos a Gueshela la acumulación de la recitación de su mantra entre todos.</li>
-                <li>Deseamos convertirnos en un ser como él. "Sarva Sidhi" significa "todos los logros", especialmente le pedimos "el estado de la Unión de Heruka". El "estado de la unión" es la iluminación.</li>
-                <li>Mientras recitamos el mantra, nos conectamos con fe con nuestro Guía Espiritual, recordamos el significado del mantra y le rogamos por sus bendiciones, que son como un gancho compasivo. Al generar el anillo de la fe en nuestro corazón, el gancho nos llevará adonde queremos. De esta manera profundizamos nuestra conexión con nuestro Guía Espiritual.</li>
+                <li>Ofreceremos a Gueshela la acumulación de la recitación de Vajrasatva entre todos.</li>
+                <li>Podés elegir recitar el mantra corto o el largo.</li>
+                <li>Al recitar el mantra, primero imaginamos que en el corazón de Padre Vajrasatva, sobre un disco lunar, hay una sílaba HUM de color blanco rodeada del mantra de cien sílabas de este mismo color dispuestas hacia la izquierda.</li>
+                <li>Todas las sílabas irradian luz y su naturaleza es la sabiduría de Guru Vajrasatva.</li>
+                <li>Recordamos que las cien sílabas del mantra son inseparables de las cien familias de Budas.</li>
+                <li>Al recitar el mantra suplicamos mentalmente a Vajrasatva que nos proteja a nosotros mismos y a todos los demás seres sintientes del sufrimiento de nuestras acciones perjudiciales y sus efectos.</li>
                 <li>Se puede sumar cualquier cantidad de recitaciones, no hace falta que sea un mala completo.</li>
             </ul>
         </details>
         <blockquote class="oracion">
-            <?php if (($config['significado'] ?? '') !== ''): ?>
-                <p class="significado"><?= nl2br($e($config['significado'])) ?></p>
-            <?php endif; ?>
-            <?php if (($config['antes_del_mantra'] ?? '') !== ''): ?>
-                <p class="antes-mantra"><?= $e($config['antes_del_mantra']) ?></p>
+            <?php
+            $previos = [
+                'introduccion'        => $config['introduccion'] ?? '',
+                'antes-de-la-suplica' => $config['antes_de_la_suplica'] ?? '',
+                'suplica'             => $config['suplica'] ?? '',
+            ];
+            ?>
+            <?php if (array_filter($previos, fn ($t) => $t !== '')): ?>
+                <div class="antes-mantras">
+                    <?php foreach ($previos as $clase => $texto): ?>
+                        <?php if ($texto !== ''): ?>
+                            <p class="<?= $clase ?>"><?= nl2br($e($texto)) ?></p>
+                        <?php endif; ?>
+                    <?php endforeach; ?>
+                </div>
             <?php endif; ?>
             <?php foreach ((array) $config['mantras'] as $etiqueta => $mantra): ?>
                 <div class="mantra-bloque">

@@ -38,7 +38,7 @@ Es intencionalmente simple, sin frameworks ni paso de compilación, para que se 
 | `app.js`, `estilos.css` | Comportamiento y estilos de la página |
 | `api.php` | La API que lee y escribe las ofrendas |
 | `db.php` | Conexión a SQLite y creación de las tablas |
-| `config.php` | Textos (título, frase destacada, mantra y su significado, dedicatoria, dorso de la tarjeta) y parámetros (meta, límites, zona horaria) |
+| `config.php` | Textos (título, frase destacada, mantras y los textos que van antes, dedicatoria, dorso de la tarjeta) y parámetros (meta, límites, zona horaria) |
 | `ajustes.php` | Pantalla de administración |
 | `clave.php` | Define la clave de Ajustes desde la consola |
 | `sw.js`, `manifest.webmanifest`, `iconos/` | Lo necesario para instalarla como app |

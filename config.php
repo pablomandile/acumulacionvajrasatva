@@ -8,8 +8,11 @@ $config = [
     'destacado' => 'La Sangha de Córdoba te agradece, Gueshela, estos 50 años de bondad, haciéndote una ofrenda llena de amor de 100.000 mantras ❤️',
 
     // Imagen entre la frase destacada y el recuadro del mantra. Vacía ('') no se muestra.
-    'imagen'     => 'imagenes/vajrasatva.jpg',
-    'imagen_alt' => 'Buda Vajrasatva sentado sobre un loto, sosteniendo un vajra a la altura del corazón y una campana en la cadera, frente a un aura dorada en un paisaje con agua y montañas.',
+    'imagen'     => 'imagenes/gueshela.jpg',
+    'imagen_alt' => 'Gueshe Kelsang Gyatso Rimpoche sonriendo frente a un micrófono, con la cita: «Desarrollar compasión y sabiduría y ayudar a los demás cuando sea posible, es el verdadero significado de la vida».',
+
+    // Frase destacada entre la imagen y «¿Qué haremos?». Vacía ('') no se muestra.
+    'frase_antes_del_plan' => '«Así pues, el logro de la iluminación es muy sencillo. Lo único que debemos hacer es esforzarnos en purificar la mente.»',
 
     // Mantras que se muestran en el recuadro, en este orden: 'etiqueta' => 'texto'.
     // Todas las recitaciones suman al mismo total, sin distinguir de qué mantra son.

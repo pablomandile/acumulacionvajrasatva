@@ -89,6 +89,9 @@ $v = (string) max(filemtime(__DIR__ . '/estilos.css'), filemtime(__DIR__ . '/app
             <img class="imagen-guia" src="<?= $e($config['imagen']) ?>?v=<?= filemtime(__DIR__ . '/' . $config['imagen']) ?>"
                  alt="<?= $e($config['imagen_alt'] ?? '') ?>" width="<?= $ancho ?>" height="<?= $alto ?>" decoding="async">
         <?php endif; ?>
+        <?php if (($config['frase_antes_del_plan'] ?? '') !== ''): ?>
+            <p class="frase-destacada"><?= $e($config['frase_antes_del_plan']) ?></p>
+        <?php endif; ?>
         <details class="plan">
             <summary>¿Qué haremos?</summary>
             <ul>

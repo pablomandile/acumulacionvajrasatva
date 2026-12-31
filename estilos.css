@@ -231,6 +231,23 @@ h1 {
     line-height: 1.5;
     color: var(--tinta-suave);
 }
+/* Cada mantra con su etiqueta chica arriba; entre uno y otro, una línea fina. */
+.mantra-bloque + .mantra-bloque {
+    margin-top: 14px;
+    padding-top: 14px;
+    border-top: 1px solid var(--borde);
+}
+.oracion p.mantra-nombre {
+    margin-bottom: 4px;
+    font-family: "Nunito", system-ui, sans-serif;
+    font-style: normal;
+    font-size: .72rem;
+    font-weight: 700;
+    letter-spacing: .22em;
+    text-transform: uppercase;
+    color: var(--lavanda-fuerte);
+}
+.oracion p.mantra { text-wrap: pretty; }
 
 /* ---------- ¿Qué haremos? (colapsable) ---------- */
 .plan {

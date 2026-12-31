@@ -3,15 +3,20 @@
 // Si existe config.local.php (no se versiona), sus valores pisan a estos: sirve
 // para que en el servidor la base viva fuera de la carpeta pública.
 $config = [
-    'titulo'   => 'Acumulación del mantra de Gueshela',
+    'titulo'   => 'Acumulación del mantra de Vajrasatva',
     // Frase destacada que va entre el título y el mantra. Dejala vacía ('') para no mostrarla.
-    'destacado' => 'La Sangha de Perú te agradece, Gueshela, estos 50 años de bondad, haciéndote una ofrenda llena de amor de 100.000 mantras ❤️',
+    'destacado' => 'La Sangha de Córdoba te agradece, Gueshela, estos 50 años de bondad, haciéndote una ofrenda llena de amor de 100.000 mantras ❤️',
 
     // Imagen entre la frase destacada y el recuadro del mantra. Vacía ('') no se muestra.
-    'imagen'     => 'imagenes/gueshela.jpg',
-    'imagen_alt' => 'Gueshe Kelsang Gyatso Rimpoche sonriendo frente a un micrófono, con la cita: «Desarrollar compasión y sabiduría y ayudar a los demás cuando sea posible, es el verdadero significado de la vida».',
+    'imagen'     => 'imagenes/vajrasatva.jpg',
+    'imagen_alt' => 'Buda Vajrasatva sentado sobre un loto, sosteniendo un vajra a la altura del corazón y una campana en la cadera, frente a un aura dorada en un paisaje con agua y montañas.',
 
-    'mantra'   => 'OM AH GURU VAJRADHARA KALPABHADRA SAMUDRA SHRIBHADRA SARVA SIDHI HUM HUM',
+    // Mantras que se muestran en el recuadro, en este orden: 'etiqueta' => 'texto'.
+    // Todas las recitaciones suman al mismo total, sin distinguir de qué mantra son.
+    'mantras' => [
+        'Mantra largo' => 'OM VAJRA SATTO SAMAYA, MANU PALAYA, VAJRA SATTO, TENO PATITA, DRIDHO ME BHAUA, SUTO KAYO MEBHAUA, SUPO KAYO ME BHAUA, ANURAKTO ME BHAUA, SARVA SIDDHI ME PRAYATZSA, SARVA KARMA SUTZSA ME, TZSITAM SHRIYAM KURU HUM, HA HA HA HA HO, BHAGAVEN, SARVA TATHAGATA, VAJRA MA ME MUNTSA, VAJRA BHAUA, MAHA SAMAYA SATTO AH HUM PHET',
+        'Mantra corto' => 'OM VAJRA SATTO SARVA SIDDHI HUM',
+    ],
 
     // Significado del mantra: se muestra arriba del mantra, más chico. Cada salto de línea se respeta.
     // Dejalo vacío ('') para no mostrarlo.

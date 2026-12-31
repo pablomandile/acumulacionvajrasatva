@@ -105,7 +105,14 @@ $v = (string) max(filemtime(__DIR__ . '/estilos.css'), filemtime(__DIR__ . '/app
             <?php if (($config['antes_del_mantra'] ?? '') !== ''): ?>
                 <p class="antes-mantra"><?= $e($config['antes_del_mantra']) ?></p>
             <?php endif; ?>
-            <p class="mantra"><?= $e($config['mantra']) ?></p>
+            <?php foreach ((array) $config['mantras'] as $etiqueta => $mantra): ?>
+                <div class="mantra-bloque">
+                    <?php if (is_string($etiqueta) && $etiqueta !== ''): ?>
+                        <p class="mantra-nombre"><?= $e($etiqueta) ?></p>
+                    <?php endif; ?>
+                    <p class="mantra"><?= $e($mantra) ?></p>
+                </div>
+            <?php endforeach; ?>
         </blockquote>
     </header>
 
